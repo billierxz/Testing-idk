@@ -36,7 +36,7 @@ local DEFAULT_BG = "100129495197691"
 
 local Window = WindUI:CreateWindow({
     Title = "SZKHUB[Duels]",
-    Author = "SZK",
+    Author = "By billierxz",
     Folder = "SZKHUB",
     ConfigName = "SZK",
     Theme = "Dark",
@@ -45,13 +45,6 @@ local Window = WindUI:CreateWindow({
     MaxSize = Vector2.new(650, 500),
     Icon = "rbxassetid://85755059842228",
     IconThemed = true,
-    local Window = WindUI:CreateWindow({
-    Title = "SZKHUB[Duels]",
-    Author = "SZK",
-    Folder = "SZKHUB",
-    Theme = "Dark",
-    Size = UDim2.fromOffset(520, 405),
-})
     HidePanelBackground = false,
     BottomDragBarEnabled = true,
     Topbar = { Height = 42, ButtonsType = "Default" },
